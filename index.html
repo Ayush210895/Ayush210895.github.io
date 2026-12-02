@@ -286,6 +286,22 @@
     text-shadow: 0 2px 14px rgba(0, 0, 0, 0.8);
   }
   .hero-meta span { color: var(--blue-bright); }
+  .hero-demo-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-top: 16px;
+    padding: 0 14px;
+    border: 1px solid var(--blue-bright);
+    color: var(--blue-bright);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .hero-demo-link:hover,
+  .hero-demo-link:focus-visible {
+    background: var(--blue-bright);
+    color: #081126;
+  }
 
   /* Impact metrics */
   .metrics {
@@ -1059,6 +1075,8 @@
   <div class="hero-grid">
     <p class="hero-bio">
       Senior Data Scientist building causal inference systems and GenAI agents that defend the number behind the answer. My work connects experimentation, Snowflake/Databricks LLM workflows, forecasting, NLP, and production ML with business decisions that can survive scrutiny.
+      <br>
+      <a class="hero-demo-link" href="https://ayush210895.github.io/ai-quality-lab/quality-lab/">Try the AI Quality Lab</a>
     </p>
     <div class="hero-meta">
       <div>📍 <span>United States</span></div>
@@ -1143,7 +1161,7 @@
         <div class="exp-role">Data Scientist · Quant Research & NLP/AI</div>
         <ul class="exp-bullets">
           <li>Built XGBoost market-prediction pipelines on Bloomberg time-series data, reaching a 62.4% weekly hit rate for bond-market forecasting</li>
-          <li>Developed a FinBERT-based sentiment engine with 87% accuracy to support credit-risk, research, and investment-decision workflows</li>
+          <li>Developed a FinBERT-based sentiment engine to support credit-risk, research, and investment-decision workflows</li>
           <li>Designed predictive pipelines in Python and SQL to model equity performance and support quantitative trading research</li>
           <li>Improved global mutual fund forecasting accuracy by 33% through feature engineering and validation on Bloomberg datasets</li>
           <li>Automated Bloomberg and YODA reporting pipelines, improving operational efficiency across research and risk reporting</li>
@@ -1241,7 +1259,7 @@
       </div>
       <div class="project-name">FinBERT Sentiment Engine</div>
       <div class="project-tag">NLP · CREDIT RISK</div>
-      <p class="project-desc">Domain-specific NLP system extracting sentiment from financial news at 87% accuracy. Integrated into credit-risk and investment-decision frameworks.</p>
+      <p class="project-desc">Domain-specific NLP system extracting sentiment from financial news. Integrated into credit-risk and investment-decision frameworks.</p>
       <div class="project-stack">
         <span>FinBERT</span><span>PyTorch</span><span>Python</span><span>NLP</span>
       </div>
